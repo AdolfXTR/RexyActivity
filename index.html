@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Modern Website</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Categories</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Our Modern Website</h1>
+      <p>Your one-stop shop for the latest products.</p>
+      <button>Shop Now</button>
+    </div>
+    <img src="images/hero.jpg" alt="Hero Image">
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <h2>Shop by Category</h2>
+    <div class="category-list">
+      <div class="category">Electronics</div>
+      <div class="category">Fashion</div>
+      <div class="category">Home & Garden</div>
+      <div class="category">Sports</div>
+      <div class="category">Toys</div>
+    </div>
+  </section>
+
+  <!-- Product Listings -->
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/keyboard.jpg" alt="Product">
+        <h3>Hyperx Alloy Origins 60 RGB Mechanical Gaming Keyboard (Black) (Aqua Tactile Switch</h3>
+        <p class="product-desc">Elevate your gaming with the HyperX Alloy Origins 60 RGB Mechanical Keyboard in sleek black. Featuring compact 60% design and durable Aqua Tactile switches, it delivers satisfying feedback and fast, accurate keystrokes. With customizable RGB lighting and a solid aluminum frame, this keyboard blends style, performance, and portability for gamers on the go</p>
+        <p class="product-price">$29.99</p>
+      </div>
+      <div class="product-card">
+        <img src="images/monitor.jpg" alt="Product">
+        <h3>Philips Creator Series 27E2F7901</h3>
+        <p class="product-desc">Enhance your creative workflow with the Philips Creator Series 27E2F7901, a 27” monitor designed for stunning visual accuracy. Featuring 4K UHD resolution and wide color gamut support, it delivers sharp details and vibrant colors. With versatile connectivity options and ergonomic design, this monitor is perfect for professionals who demand precision and comfort during long work sessions.</p>
+        <p class="product-price">$499.99</p>
+      </div>
+      <div class="product-card">
+        <img src="images/mouse.jpg" alt="Product">
+        <h3>PRO X SUPERLIGHT 2 DEXLIGHTSPEED Wireless Gaming Mouse</h3>
+        <p class="product-desc">Experience ultra-fast precision with the PRO X SUPERLIGHT 2 DEXLIGHTSPEED wireless gaming mouse. Designed for competitive gamers, it features an incredibly lightweight build and advanced wireless technology for lag-free, responsive tracking. With long battery life and customizable buttons, this mouse delivers top-tier performance and comfort during intense gaming sessions.</p>
+        <p class="product-price">$99.99</p>
+      </div>
+      <div class="product-card">
+        <img src="images/mousepad.jpg" alt="Product">
+        <h3>RGB Mousepad Led Mouse Pad, Large Mouse Pad,Led and Big Mouse mat</h3>
+        <p class="product-desc">【14 Lighting Modes】This gaming mouse pad features 14 lighting modes: including colorful, dynamic breathing lighting mode and monochrome static lighting mode, making your gaming atmosphere warmer and more atmospheric. It also has a power-off memory function, which can memorize the mode you selected last time.</p>
+        <p class="product-price">$19.99</p>
+      </div>
+      <div class="product-card">
+        <img src="images/gpu.jpg" alt="Product">
+        <h3>GIGABYTE Introduces GeForce® GTX 1050 Ti and GTX 1050 Graphics Card Lines</h3>
+        <p class="product-desc">GIGABYTE launches the GeForce® GTX 1050 Ti and GTX 1050 graphics cards, delivering efficient 1080p gaming performance with NVIDIA’s Pascal architecture. Featuring custom cooling solutions and factory overclocking options, these cards offer reliable, smooth gameplay and vibrant visuals—perfect for budget-conscious gamers seeking quality and value</p>
+        <p class="product-price">$140</p>
+      </div>
+      <div class="product-card">
+        <img src="images/unit.jpg" alt="Product">
+        <h3>PC CASE ATX 9 PWM ARGB Fans Pre-Installed</h3>
+        <p class="product-desc">Elevate your gaming setup with this sleek ATX mid-tower case, featuring 9 pre-installed PWM ARGB fans for vibrant lighting and superior airflow. The panoramic tempered glass side panel showcases your build, while USB Type-C connectivity and support for a 360mm radiator ensure modern functionality and advanced cooling for high-performance systems.</p>
+        <p class="product-price">$89.99</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Modern Website. All rights reserved.
+  </footer>
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('nav');
+    navToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      navToggle.classList.toggle('open');
+    });
+  </script>
